@@ -29,7 +29,7 @@ accent       #d97757
 
 ```sh
 mkdir -p ~/.config/ghostty/themes
-curl -fsSL https://raw.githubusercontent.com/<user>/ghostty-claude-themes/main/themes/claude \
+curl -fsSL https://raw.githubusercontent.com/random-yang/ghostty-claude-themes/main/themes/claude \
   -o ~/.config/ghostty/themes/claude
 ```
 
@@ -44,7 +44,7 @@ Swap `claude` for `claude-light` for the light variant.
 ### Option 2 — git clone + symlink (both themes, stay in sync)
 
 ```sh
-git clone https://github.com/<user>/ghostty-claude-themes.git ~/src/ghostty-claude-themes
+git clone https://github.com/random-yang/ghostty-claude-themes.git ~/src/ghostty-claude-themes
 mkdir -p ~/.config/ghostty/themes
 ln -sf ~/src/ghostty-claude-themes/themes/claude       ~/.config/ghostty/themes/claude
 ln -sf ~/src/ghostty-claude-themes/themes/claude-light ~/.config/ghostty/themes/claude-light
