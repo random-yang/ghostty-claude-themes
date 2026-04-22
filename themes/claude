@@ -1,0 +1,25 @@
+background = 262322
+foreground = e8dcc7
+cursor-color = d97757
+cursor-text = 262322
+selection-background = 4a3f35
+selection-foreground = f5efe6
+
+# normal
+palette = 0=#3d3929
+palette = 1=#c15f3c
+palette = 2=#8a9a5b
+palette = 3=#d97757
+palette = 4=#7a9aab
+palette = 5=#b08968
+palette = 6=#a9c9b8
+palette = 7=#e8dcc7
+# bright
+palette = 8=#5c5245
+palette = 9=#e08968
+palette = 10=#a8b870
+palette = 11=#f0a878
+palette = 12=#95b0c0
+palette = 13=#c89ab8
+palette = 14=#b8d9c8
+palette = 15=#faf9f5
